@@ -1,0 +1,41 @@
+.sobre-mi {
+    background-color: #f0f0f0;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    position: sticky;
+    gap: 15px;
+    text-align: center;
+    justify-content: center;
+}
+
+.sobre-mi img{
+    width: 100px;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+body{
+    text-align: center;
+    justify-content: center;
+}
+
+header{
+    text-align: center;
+    justify-content: center;
+}
